@@ -1,0 +1,16 @@
+IT Support Frequently Asked Questions (FAQ) - Acme Tech Solutions (Fictional)
+
+Q: How do I reset my corporate password?
+A: Visit the self-service identity portal and click "Forgot Password". You will receive a one-time verification code on your registered phone. If you are locked out, contact the IT Helpdesk.
+
+Q: How do I connect to the company VPN?
+A: Open the AcmeConnect VPN client, select the nearest regional gateway, and sign in using your corporate email and multi-factor authentication (MFA) code.
+
+Q: How do I request new software or hardware?
+A: Submit a ticket through the IT Service Desk portal under "Hardware & Software Requests". Standard software approvals take 1 to 2 business days; laptop replacements require manager approval and take up to 5 business days.
+
+Q: What should I do if I suspect a phishing email?
+A: Do not click any links or download attachments. Forward the suspicious email to security@acmetech.example and delete it from your inbox.
+
+Q: What are the IT Helpdesk support hours?
+A: Live IT Helpdesk support is available Monday to Friday from 8:00 AM to 8:00 PM. Urgent after-hours outages can be escalated via the emergency hotline.

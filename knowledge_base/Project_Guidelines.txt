@@ -1,0 +1,18 @@
+Engineering Project Guidelines - Acme Tech Solutions (Fictional)
+
+1. Repository and Branching Strategy
+All project source code must be stored in Git using a main branch and feature branches.
+Branch names should follow the format: feature/<ticket-id>-short-description or bugfix/<ticket-id>-short-description.
+Direct commits to the main branch are prohibited; every change requires a pull request and at least one peer review.
+
+2. Coding Standards
+Python projects must follow PEP 8 formatting guidelines, use descriptive variable names, and include docstrings for all public functions.
+Never hardcode API keys, passwords, or database credentials in source files; always load secrets from environment variables.
+
+3. Testing and Quality Assurance
+Every new feature must include unit tests covering both normal inputs and edge cases such as blank inputs or missing files.
+Automated tests must pass before merging a pull request.
+
+4. Documentation and Deployment
+Each repository must contain a README.md file explaining setup steps, dependencies, and run commands.
+Production deployments are scheduled on Tuesdays and Thursdays between 10:00 AM and 2:00 PM to ensure support coverage.
