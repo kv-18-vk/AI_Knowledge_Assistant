@@ -1,6 +1,6 @@
 # AI Knowledge Assistant (Core Local Edition)
 
-A Python-based local Knowledge Assistant built for the **AI Knowledge Assistant** Capstone Project. Instead of calling an external LLM API, this core edition searches a local `knowledge_base/` folder (TXT and CSV files), generates clearly labelled simulated responses grounded in source documents, tracks unique/duplicate questions, and saves structured conversation history to `history.json`.
+A Python-based local Knowledge Assistant built for the **AI Knowledge Assistant** Project. Instead of calling an external LLM API, this core edition searches a local `knowledge_base/` folder (TXT and CSV files), generates clearly labelled simulated responses grounded in source documents, tracks unique/duplicate questions, and saves structured conversation history to `history.json`.
 
 ---
 
@@ -17,6 +17,7 @@ ai_knowledge_assistant/
 ├── README.md                # Setup instructions, examples, and 12-topic mapping
 └── knowledge_base/
     ├── HR_Policy.txt
+    ├── HR_Policy.pdf
     ├── Project_Guidelines.txt
     ├── IT_FAQ.txt
     └── Department_Contacts.csv
